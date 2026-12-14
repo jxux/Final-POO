@@ -1,20 +1,33 @@
 plugins {
     id 'java'
+    id 'application'
 }
 
 group = 'pe.edu.isil'
 version = '1.0-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
 
 repositories {
     mavenCentral()
 }
 
 dependencies {
-    testImplementation platform('org.junit:junit-bom:6.0.0')
-    testImplementation 'org.junit.jupiter:junit-jupiter'
-    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    implementation 'org.hibernate.orm:hibernate-core:6.6.4.Final'
+    implementation 'com.mysql:mysql-connector-j:9.1.0'
+//    testImplementation platform('org.junit:junit-bom:6.0.0')
+//    testImplementation 'org.junit.jupiter:junit-jupiter'
+//    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
-test {
-    useJUnitPlatform()
+application {
+    mainClass = 'pe.edu.isil.Main'
 }
+
+//test {
+//    useJUnitPlatform()
+//}
