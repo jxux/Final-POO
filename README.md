@@ -27,7 +27,7 @@ Permite principalmente:
 ---
 
 ## Video de Sustentación en YouTube
-🔗 **[Ver video de exposición del equipo]()**
+🔗 **[Ver video de exposición del equipo](https://youtu.be/R7o7zzFvGu8)**
 
 ---
 
